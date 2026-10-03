@@ -2,7 +2,7 @@
 
 [Русский](README.md) · **English**
 
-<img src="https://raw.githubusercontent.com/chaki53/fastconnect/main/assets/logo.png" width="110" alt="FastConnect"/>
+<img src="assets/logo.png" width="110" alt="FastConnect"/>
 
 # FastConnect for Android
 
